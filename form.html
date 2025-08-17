@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced HTML5 Form</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; line-height: 1.6; }
+        header, main, footer { margin-bottom: 30px; }
+        h1, h2 { color: #333; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+        table, th, td { border: 1px solid #ccc; }
+        th, td { padding: 10px; text-align: left; }
+        form { max-width: 700px; }
+        fieldset { margin-bottom: 20px; padding: 15px; border: 1px solid #ccc; }
+        legend { font-weight: bold; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input, select, textarea { width: 100%; padding: 8px; margin-bottom: 15px; box-sizing: border-box; }
+        input[type="radio"], input[type="checkbox"] { width: auto; margin-right: 5px; }
+        button { padding: 10px 20px; font-size: 1rem; }
+        img, video { max-width: 100%; height: auto; margin-bottom: 15px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to the Enhanced HTML5 Page</h1>
+        <p>This page demonstrates advanced HTML5 content including lists, tables, media, and a complete user-friendly form with validation.</p>
+    </header>
+
+    <main>
+        <!-- Lists Section -->
+        <section>
+            <h2>Our Services</h2>
+            <ul>
+                <li>Web Development</li>
+                <li>Mobile App Development</li>
+                <li>Data Analysis & Visualization</li>
+                <li>AI & Machine Learning Solutions</li>
+            </ul>
+        </section>
+
+        <!-- Tables Section -->
+        <section>
+            <h2>Pricing Table</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Service</th>
+                        <th>Description</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Web Development</td>
+                        <td>Full-stack website design and development</td>
+                        <td>$1000</td>
+                    </tr>
+                    <tr>
+                        <td>Mobile App</td>
+                        <td>iOS & Android application development</td>
+                        <td>$2000</td>
+                    </tr>
+                    <tr>
+                        <td>Data Analytics</td>
+                        <td>Data cleaning, analysis, and dashboards</td>
+                        <td>$800</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Media Section -->
+        <section>
+            <h2>Media Examples</h2>
+            <figure>
+                <img src="https://via.placeholder.com/600x300" alt="Sample Image">
+                <figcaption>Sample Image: Placeholder example.</figcaption>
+            </figure>
+
+            <figure>
+                <video controls>
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <figcaption>Sample Video: Placeholder video example.</figcaption>
+            </figure>
+        </section>
+
+        <!-- Form Section -->
+        <section>
+            <h2>Registration Form</h2>
+            <form action="#" method="post" autocomplete="on">
+                
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required minlength="3">
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="e.g., +254701234567" pattern="^\+254\d{9}$" required>
+
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Account Details</legend>
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" placeholder="Choose a username" required>
+
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" placeholder="Enter password" required minlength="6">
+
+                    <label for="confirm">Confirm Password:</label>
+                    <input type="password" id="confirm" name="confirm" placeholder="Re-enter password" required minlength="6">
+
+                    <label for="newsletter">Subscribe to newsletter:</label>
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Preferences</legend>
+                    <label for="gender">Gender:</label>
+                    <input type="radio" id="male" name="gender" value="male" required> <label for="male" style="display:inline;">Male</label>
+                    <input type="radio" id="female" name="gender" value="female"> <label for="female" style="display:inline;">Female</label>
+
+                    <label for="country">Country:</label>
+                    <select id="country" name="country" required>
+                        <option value="">Select your country</option>
+                        <option value="kenya">Kenya</option>
+                        <option value="uganda">Uganda</option>
+                        <option value="tanzania">Tanzania</option>
+                        <option value="rwanda">Rwanda</option>
+                    </select>
+
+                    <label for="bio">Short Bio:</label>
+                    <textarea id="bio" name="bio" placeholder="Tell us about yourself" rows="4"></textarea>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Other Information</legend>
+                    <label for="referral">Referral Code (optional):</label>
+                    <input type="text" id="referral" name="referral" readonly value="WELCOME2025">
+                </fieldset>
+
+                <button type="submit">Submit Form</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 HTML5 Enhanced Form Example. All rights reserved.</p>
+    </footer>
+</body>
+</html>
